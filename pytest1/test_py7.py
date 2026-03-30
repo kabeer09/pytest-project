@@ -1,0 +1,15 @@
+import pytest
+
+@pytest.fixture
+def sample_data():
+    return [1,2,3,6]
+
+
+def test_sum(sample_data):
+    assert sum(sample_data) == 12
+    
+def test_len(sample_data):
+    assert len(sample_data) ==4
+
+
+    
